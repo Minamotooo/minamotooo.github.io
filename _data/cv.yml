@@ -138,7 +138,7 @@ cv:
         date: 2026-06
         awarder: CodeCrafters International
         url: https://codecraftersintl.com/
-        summary: "Awarded BDT 45,000 for the paper <a href='https://aclanthology.org/2026.mellm-1.25/' target='_blank'><em>Causal Localization of the English Pivot in LLaVA: Mechanistic VLM Analysis and Training-Free Multilingual Steering</em></a> (accepted at MeLLM @ ACL 2026)."
+        summary: "Awarded for the paper <a href='https://aclanthology.org/2026.mellm-1.25/' target='_blank'><em>Causal Localization of the English Pivot in LLaVA: Mechanistic VLM Analysis and Training-Free Multilingual Steering</em></a> (accepted at MeLLM @ ACL 2026)."
 
       - title: "University Merit Scholarships, BUET"
         awarder: "2022-23, 2023-24"
@@ -180,6 +180,12 @@ cv:
         keywords: ["React", "Next.js", "Express", "PostgreSQL", "MongoDB"]
       - name: Tools
         keywords: ["Git", "LaTeX"]
+
+    Languages:
+      - name: Bangla
+        summary: Native
+      - name: English
+        summary: "Proficient (IELTS Academic, Overall Band 7.5/9.0; CEFR C1)"
 
     References:
       - name: Dr. Rifat Shahriyar
