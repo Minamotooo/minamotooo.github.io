@@ -133,7 +133,13 @@ cv:
           - Built a full-stack travel planning platform covering accommodations, dining, attractions, and tour guides.
         start_date: 2024-03
 
-    Academic Award:
+    Academic Awards:
+      - title: "CodeCrafters–Investortools Research Grant"
+        date: 2026-06
+        awarder: CodeCrafters International
+        url: https://codecraftersintl.com/
+        summary: "Awarded BDT 45,000 for the paper <a href='https://aclanthology.org/2026.mellm-1.25/' target='_blank'><em>Causal Localization of the English Pivot in LLaVA: Mechanistic VLM Analysis and Training-Free Multilingual Steering</em></a> (accepted at MeLLM @ ACL 2026)."
+
       - title: "University Merit Scholarships, BUET"
         awarder: "2022-23, 2023-24"
         summary: "Awarded twice for outstanding academic results."
