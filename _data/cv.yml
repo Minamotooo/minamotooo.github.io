@@ -74,7 +74,7 @@ cv:
         end_date: present
         highlights:
           - How self-supervised models allocate capacity between stable and useful features, and why this causes feature suppression in JEPAs.
-          - "<em>Collaborators:</em> Jing Yu Lim (PhD student, Prof. Dianbo Liu's Lab) and Rushi Shah (PhD student)."
+          - "<em>Collaborators:</em> <a href='https://scholar.google.com/citations?user=MDA9DLoAAAAJ' target='_blank'>Jing Yu Lim</a> and <a href='https://scholar.google.com/citations?user=mG6-KswAAAAJ' target='_blank'>Rushi Shah</a>, PhD students in <a href='https://scholar.google.com/citations?user=kGSzBpMAAAAJ' target='_blank'>Prof. Dianbo Liu</a>'s Lab, NUS."
           - "<em>Supervisors:</em> <a href='https://scholar.google.com/citations?user=p-w4hOUAAAAJ' target='_blank'>Prof. Rifat Shahriyar</a> and <a href='https://scholar.google.com/citations?user=K-AIPzQAAAAJ' target='_blank'>Prof. A. B. M. Alim Al Islam</a>, Department of CSE, BUET."
 
       - position: Boston University
