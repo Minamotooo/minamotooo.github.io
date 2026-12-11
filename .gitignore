@@ -18,3 +18,6 @@ vendor
 
 # PhD-application CV: kept local only, never pushed
 phd_cv/
+
+# Anwar Group i2i application CV (has the phone number): kept local only, never pushed
+anwar_i2i_cv/

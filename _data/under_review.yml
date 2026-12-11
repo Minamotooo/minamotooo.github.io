@@ -3,8 +3,10 @@
 # and a trailing ^N (e.g. "Name^1") shows a numbered superscript.
 # `figure` (optional) is a file in assets/img/publication_preview/; `figure_alt` describes it.
 # `figure_fit: cover` (optional) fills the thumbnail with the figure's centre, for very wide figures.
+# `arxiv` (optional) is the arXiv ID, shown as an arXiv button after Abstract.
 - title: "Not All in One View: Bringing Evidence Together for Training-Free Chart and Table Question Answering"
   authors: ["Abrar Zahin Raihan*", "Aurchi Chowdhury*", "Nazia Tasnim"]
+  arxiv: "2612.15776"
   figure: cr1r-pipeline.jpg
   figure_alt: "CR1R pipeline: importance map, rectify and gate, connected components, rank-1 refinement, then one crop per component passed to a frozen VLM"
   abstract: >-
@@ -18,7 +20,8 @@
     Video world models keep a memory of past frames to stay consistent when the camera returns to a place. When the world changes between visits, a memory frame can show a state that no longer holds, and a model that trusts it draws the old state. Recency, camera overlap and image similarity all rate such out-of-date memory as a good match. We propose MemPMI, a training-free, test-time audit that asks the frozen world model itself. MemPMI scores a memory by the model's denoising loss with irrelevant memories minus its loss with the memory. With the weighting of the evidence lower bound (ELBO), this score estimates the pointwise mutual information (PMI) between the view and the memory. It has the same zero point for every model, and its map over the view shows where a memory contradicts it. On eight released world models and five datasets, MemPMI detects out-of-date memory, tells which of two views a memory contradicts, and locates the change better than image, camera, learned and raw-likelihood baselines, even when the memory was seen from a very different angle. Without generating video, it also measures how much each model uses its memory, and forgetting the frames it flags improves later predictions.
 
 - title: "Nothing to Attend To: Redundancy, Not Synergy, in Multimodal Molecular Property Prediction"
-  authors: ["Abrar Zahin Raihan^1", "Aurchi Chowdhury^1", "Md Toki Tahmid^2", "Tanjeem Azwad Zaman^2", "Era Sanjida Islam^3", "M. Saifur Rahman"]
+  authors: ["Abrar Zahin Raihan^1", "Aurchi Chowdhury^1", "Md Toki Tahmid^3", "Tanjeem Azwad Zaman^3", "Era Sanjida Islam^5", "M. Saifur Rahman"]
+  arxiv: "2612.12678"
   figure: nothing-to-attend-architecture.jpg
   figure_fit: cover
   figure_alt: "A molecule is encoded as SMILES, a molecular graph and a line graph by a frozen chemical language model and two graph autoencoders; linear probes show the language model already captures the properties the graph encoders capture"

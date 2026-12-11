@@ -59,13 +59,13 @@ cv:
 
     Under Review:
       - title: "Not All in One View: Bringing Evidence Together for Training-Free Chart and Table Question Answering"
-        summary: "Abrar Zahin Raihan<sup>*</sup>, <strong>Aurchi Chowdhury<sup>*</sup></strong> and Nazia Tasnim<br><small><em><sup>*</sup>Equal contribution</em></small>"
+        summary: "Abrar Zahin Raihan<sup>*</sup>, <strong>Aurchi Chowdhury<sup>*</sup></strong> and Nazia Tasnim<br><a href='https://arxiv.org/abs/2612.15776' target='_blank'><i class='fa-solid fa-file-pdf'></i> Paper</a><br><small><em><sup>*</sup>Equal contribution</em></small>"
 
       - title: "MemPMI: Test-Time Auditing of World-Model Memory"
         summary: "Abrar Zahin Raihan<sup>*</sup>, <strong>Aurchi Chowdhury<sup>*</sup></strong> and Nazia Tasnim<br><small><em><sup>*</sup>Equal contribution</em></small>"
 
       - title: "Nothing to Attend To: Redundancy, Not Synergy, in Multimodal Molecular Property Prediction"
-        summary: "Abrar Zahin Raihan<sup>1</sup>, <strong>Aurchi Chowdhury<sup>1</sup></strong>, Md Toki Tahmid<sup>2</sup>, Tanjeem Azwad Zaman<sup>2</sup>, Era Sanjida Islam<sup>3</sup> and M. Saifur Rahman"
+        summary: "Abrar Zahin Raihan<sup>1</sup>, <strong>Aurchi Chowdhury<sup>1</sup></strong>, Md Toki Tahmid<sup>3</sup>, Tanjeem Azwad Zaman<sup>3</sup>, Era Sanjida Islam<sup>5</sup> and M. Saifur Rahman<br><a href='https://arxiv.org/abs/2612.12678' target='_blank'><i class='fa-solid fa-file-pdf'></i> Paper</a>"
 
     Research Collaborations:
       - position: National University of Singapore (Ongoing)

@@ -150,6 +150,15 @@
       \small #2 & \\
     \end{tabular*}\vspace{2pt}
 }
+% The same, with a links row underneath for papers that have a preprint: {title}{authors}{links}
+\newcommand{\resumeUnderReviewLinked}[3]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{>{\raggedright\arraybackslash}p{0.85\textwidth}@{\extracolsep{\fill}}r}
+      \textbf{#1} & \\
+      \small #2 & \\
+      \small #3 & \\
+    \end{tabular*}\vspace{2pt}
+}
 
 %-------------------------------------------
 %%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -211,15 +220,17 @@
 %-----------UNDER REVIEW-----------
 \section{\texorpdfstring{UNDER REVIEW \ {\normalfont\footnotesize\itshape\textsuperscript{*}Equal contribution}}{UNDER REVIEW}}
   \resumeSubHeadingListStart
-    \resumeUnderReview
+    \resumeUnderReviewLinked
       {Not All in One View: Bringing Evidence Together for Training-Free Chart and Table Question Answering}
       {Abrar Zahin Raihan\textsuperscript{*}, \textbf{Aurchi Chowdhury\textsuperscript{*}} and Nazia Tasnim}
+      {\href{https://arxiv.org/abs/2612.15776}{\raisebox{-0.2\height}\faFilePdf\ Paper}}
     \resumeUnderReview
       {MemPMI: Test-Time Auditing of World-Model Memory}
       {Abrar Zahin Raihan\textsuperscript{*}, \textbf{Aurchi Chowdhury\textsuperscript{*}} and Nazia Tasnim}
-    \resumeUnderReview
+    \resumeUnderReviewLinked
       {Nothing to Attend To: Redundancy, Not Synergy, in Multimodal Molecular Property Prediction}
-      {Abrar Zahin Raihan\textsuperscript{1}, \textbf{Aurchi Chowdhury\textsuperscript{1}}, Md Toki Tahmid\textsuperscript{2}, Tanjeem Azwad Zaman\textsuperscript{2}, \mbox{Era Sanjida Islam\textsuperscript{3}} and \mbox{M.\ Saifur Rahman}}
+      {Abrar Zahin Raihan\textsuperscript{1}, \textbf{Aurchi Chowdhury\textsuperscript{1}}, Md Toki Tahmid\textsuperscript{3}, Tanjeem Azwad Zaman\textsuperscript{3}, \mbox{Era Sanjida Islam\textsuperscript{5}} and \mbox{M.\ Saifur Rahman}}
+      {\href{https://arxiv.org/abs/2612.12678}{\raisebox{-0.2\height}\faFilePdf\ Paper}}
   \resumeSubHeadingListEnd
 \vspace{-5pt}
 
