@@ -150,6 +150,15 @@
       \small #2 & \\
     \end{tabular*}\vspace{2pt}
 }
+% The same, with an extra italic note row: {title}{authors}{note}
+\newcommand{\resumeUnderReviewNoted}[3]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{>{\raggedright\arraybackslash}p{0.85\textwidth}@{\extracolsep{\fill}}r}
+      \textbf{#1} & \\
+      \small #2 & \\
+      \textit{\small #3} & \\
+    \end{tabular*}\vspace{2pt}
+}
 % The same, with a links row underneath for papers that have a preprint: {title}{authors}{links}
 \newcommand{\resumeUnderReviewLinked}[3]{
   \vspace{-2pt}\item
@@ -228,9 +237,10 @@
       {Not All in One View: Bringing Evidence Together for Training-Free Chart and Table Question Answering}
       {Abrar Zahin Raihan\textsuperscript{*}, \textbf{Aurchi Chowdhury\textsuperscript{*}} and Nazia Tasnim}
       {\href{https://arxiv.org/abs/2612.15776}{\raisebox{-0.2\height}\faFilePdf\ Paper}}
-    \resumeUnderReview
+    \resumeUnderReviewNoted
       {MemPMI: Test-Time Auditing of World-Model Memory}
       {Abrar Zahin Raihan\textsuperscript{*}, \textbf{Aurchi Chowdhury\textsuperscript{*}} and Nazia Tasnim}
+      {Extended version to be submitted to \href{https://iccv.thecvf.com/}{\textcolor{black}{ICCV 2027}}}
     \resumeUnderReviewLinked
       {Nothing to Attend To: Redundancy, Not Synergy, in Multimodal Molecular Property Prediction}
       {Abrar Zahin Raihan\textsuperscript{*}, \textbf{Aurchi Chowdhury\textsuperscript{*}}, Md Toki Tahmid, Tanjeem Azwad Zaman, \mbox{Era Sanjida Islam} and \mbox{M.\ Saifur Rahman}}
