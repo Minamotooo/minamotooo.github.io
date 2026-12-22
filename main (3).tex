@@ -132,7 +132,7 @@
 % Bold title with the date on the right, then the description wrapping across the full width.
 \newcommand{\resumeAward}[3]{
   \vspace{-2pt}\item
-    \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
+    \begin{tabular*}{\linewidth}[t]{>{\raggedright\arraybackslash}p{0.8\linewidth}@{\extracolsep{\fill}}r}
       \textbf{\small\textcolor{linkblue}{#1}} & \textbf{\small #2} \\
       \multicolumn{2}{>{\raggedright\arraybackslash}p{\linewidth}}{\small #3} \\
     \end{tabular*}\vspace{-4pt}
@@ -306,6 +306,10 @@
 \section{ACADEMIC AWARDS}
   \resumeNumberedListStart
     \resumeAward
+      {\href{https://rise.buet.ac.bd/undergraduate-research.php}{RISE Undergraduate Research Grant, BUET}}
+      {Dec 2026}
+      {Awarded a research grant for the undergraduate thesis, supervised by \href{https://scholar.google.com/citations?user=p-w4hOUAAAAJ}{Prof.\ Rifat Shahriyar} and \href{https://scholar.google.com/citations?user=K-AIPzQAAAAJ}{Prof.\ A. B. M. Alim Al Islam}.}
+    \resumeAward
       {\href{https://codecraftersintl.com/}{CodeCrafters--Investortools Research Grant, CodeCrafters International}}
       {Jun 2026}
       {Awarded for the paper \href{https://aclanthology.org/2026.mellm-1.25/}{\textit{Causal Localization of the English Pivot in LLaVA: Mechanistic VLM Analysis and Training-Free Multilingual Steering}} (accepted at MeLLM @ ACL 2026).}
@@ -322,7 +326,7 @@
       {Apr 2026}
       {Delivered a research pitch on efficient deep learning for hate speech detection in low-resource Bangla.}
     \resumeAward
-      {\href{https://github.com/Minamotooo/Luck-Is-All-You-Need-DL-Sprint-4.0}{11th / 124, DL Sprint 4.0: Bengali Long-Form ASR \& Diarization $|$ BUET CSE Fest 2026}}
+      {\href{https://github.com/Minamotooo/Luck-Is-All-You-Need-DL-Sprint-4.0}{Top 10\% of 120+ teams, DL Sprint 4.0: Bengali Long-Form ASR \& Diarization $|$ BUET CSE Fest 2026}}
       {Mar 2026}
       {7th / 124 in ASR and 4th / 124 in Diarization; built \textbf{WhisperAlign} for low-resource Bengali ASR and domain-adapted \textbf{Pyannote} with \textbf{Dual-VAD intersection} for speaker diarization.}
     \resumeAward

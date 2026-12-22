@@ -132,6 +132,11 @@ cv:
         start_date: 2024-03
 
     Academic Awards:
+      - title: "RISE Undergraduate Research Grant, BUET"
+        date: 2026-12
+        url: https://rise.buet.ac.bd/undergraduate-research.php
+        summary: "Awarded a research grant for the undergraduate thesis, supervised by <a href='https://scholar.google.com/citations?user=p-w4hOUAAAAJ' target='_blank'>Prof. Rifat Shahriyar</a> and <a href='https://scholar.google.com/citations?user=K-AIPzQAAAAJ' target='_blank'>Prof. A. B. M. Alim Al Islam</a>."
+
       - title: "CodeCrafters–Investortools Research Grant"
         date: 2026-06
         awarder: CodeCrafters International
@@ -149,7 +154,7 @@ cv:
         url: https://www.facebook.com/events/1499256075247393/
         summary: "Delivered a research pitch on efficient deep learning for hate speech detection in low-resource Bangla."
 
-      - title: "11th / 124, DL Sprint 4.0: Bengali Long-Form ASR & Diarization"
+      - title: "Top 10% of 120+ teams, DL Sprint 4.0: Bengali Long-Form ASR & Diarization"
         date: 2026-03
         awarder: BUET CSE Fest 2026
         url: https://github.com/Minamotooo/Luck-Is-All-You-Need-DL-Sprint-4.0
