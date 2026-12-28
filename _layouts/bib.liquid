@@ -105,6 +105,13 @@
       {% if entry.abstract %}
         <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
       {% endif %}
+      {% if entry.extension %}
+        {% if entry.extension_url %}
+          <a href="{{ entry.extension_url }}" class="extension btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">{{ entry.extension }}</a>
+        {% else %}
+          <span class="extension btn btn-sm z-depth-0">{{ entry.extension }}</span>
+        {% endif %}
+      {% endif %}
       {% if entry.doi %}
         <a href="https://doi.org/{{ entry.doi }}" class="btn btn-sm z-depth-0" role="button">DOI</a>
       {% endif %}

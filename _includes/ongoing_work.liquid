@@ -14,7 +14,18 @@
           {% endif %}
           {% include author_line.liquid names=work.authors %}
           {% include pub_credits.liquid item=work %}
+          {% if work.tag %}
+            <div class="periodical">{{ work.tag }}</div>
+          {% endif %}
           <p class="thesis-desc">{{ work.description }}</p>
+          {% if work.award %}
+            <div class="links">
+              <a class="award btn btn-sm z-depth-0" role="button">{{ work.award_name | default: 'Awarded' }}</a>
+            </div>
+            <div class="award hidden d-print-inline">
+              <p>{{ work.award | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+            </div>
+          {% endif %}
         </div>
       </div>
     </li>
