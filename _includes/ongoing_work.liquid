@@ -14,8 +14,8 @@
           {% endif %}
           {% include author_line.liquid names=work.authors %}
           {% include pub_credits.liquid item=work %}
-          {% if work.tag %}
-            <div class="periodical">{{ work.tag }}</div>
+          {% if work.funded_by %}
+            <div class="pub-credits"><span class="pub-credits__group"><span class="pub-credits__label">Funded by</span> {{ work.funded_by }}</span></div>
           {% endif %}
           <p class="thesis-desc">{{ work.description }}</p>
           {% if work.award %}
