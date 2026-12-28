@@ -34,7 +34,7 @@ cv:
         end_date: 2021-12
         highlights:
           - "Secondary School Certificate (SSC) | GPA: 5.00/5.00"
-          - "Higher Secondary Certificate (HSC) | GPA: 5.00/5.00 (Board Scholarship)"
+          - "Higher Secondary Certificate (HSC) | GPA: 5.00/5.00 (Board General Scholarship)"
 
     Publications:
       - title: "MemPMI: Test-Time Auditing of World-Model Memory"
