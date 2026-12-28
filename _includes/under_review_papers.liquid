@@ -1,5 +1,5 @@
 {% comment %}
-  Papers under review, from _data/under_review.yml (title, authors, mentors, abstract and arXiv ID).
+  Papers under review, from _data/under_review.yml (title, authors, mentors, optional note, abstract and arXiv ID).
   Used by the "Under review" tab on the About and Publications pages.
 {% endcomment %}
 <ol class="bibliography">
@@ -15,6 +15,9 @@
           {% endif %}
           <div class="title">{{ paper.title }}</div>
           {% include author_line.liquid names=paper.authors %}
+          {% if paper.note %}
+            <div class="periodical"><em>{{ paper.note }}</em></div>
+          {% endif %}
           {% include pub_credits.liquid item=paper %}
           <div class="links">
             <a class="abstract btn btn-sm z-depth-0" role="button">Abstract</a>

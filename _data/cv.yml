@@ -37,6 +37,15 @@ cv:
           - "Higher Secondary Certificate (HSC) | GPA: 5.00/5.00 (Board Scholarship)"
 
     Publications:
+      - title: "MemPMI: Test-Time Auditing of World-Model Memory"
+        authors:
+          - Abrar Zahin Raihan*
+          - Aurchi Chowdhury*
+          - Nazia Tasnim
+        publisher: "<a href='https://robust-ai-2027.github.io/aaai27_workshop/' target='_blank'>Workshop on Multi-Objective and Multi-Task Optimization for Robust AI (MultiRobust), AAAI 2027</a>"
+        releaseDate: 2027-02
+        summary: "Abrar Zahin Raihan<sup>*</sup>, <strong>Aurchi Chowdhury<sup>*</sup></strong> and Nazia Tasnim<br>Montréal, Canada<br><em>Extended version to be submitted to <a href='https://iccv.thecvf.com/' target='_blank'>ICCV 2027</a></em><br><small><em><sup>*</sup>Equal contribution</em></small>"
+
       - title: "Causal Localization of the English Pivot in LLaVA: Mechanistic VLM Analysis and Training-Free Multilingual Steering"
         authors:
           - Abrar Zahin Raihan*
@@ -58,9 +67,6 @@ cv:
     Under Review:
       - title: "Not All in One View: Bringing Evidence Together for Training-Free Chart and Table Question Answering"
         summary: "Abrar Zahin Raihan<sup>*</sup>, <strong>Aurchi Chowdhury<sup>*</sup></strong> and Nazia Tasnim<br><a href='https://arxiv.org/abs/2612.15776' target='_blank'><i class='fa-solid fa-file-pdf'></i> Paper</a><br><small><em><sup>*</sup>Equal contribution</em></small>"
-
-      - title: "MemPMI: Test-Time Auditing of World-Model Memory"
-        summary: "Abrar Zahin Raihan<sup>*</sup>, <strong>Aurchi Chowdhury<sup>*</sup></strong> and Nazia Tasnim<br><em>Extended version to be submitted to <a href='https://iccv.thecvf.com/' target='_blank'>ICCV 2027</a></em><br><small><em><sup>*</sup>Equal contribution</em></small>"
 
       - title: "Nothing to Attend To: Redundancy, Not Synergy, in Multimodal Molecular Property Prediction"
         summary: "Abrar Zahin Raihan<sup>*</sup>, <strong>Aurchi Chowdhury<sup>*</sup></strong>, Md Toki Tahmid, Tanjeem Azwad Zaman, Era Sanjida Islam and M. Saifur Rahman<br><a href='https://arxiv.org/abs/2612.12678' target='_blank'><i class='fa-solid fa-file-pdf'></i> Paper</a><br><small><em><sup>*</sup>Equal contribution</em></small>"
