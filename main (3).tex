@@ -137,6 +137,15 @@
       \textit{\small #6} & \\
     \end{tabular*}\vspace{2pt}
 }
+% The same, without a links row: {title}{date}{authors}{venue}{location}
+\newcommand{\resumePublicationPlain}[5]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{>{\raggedright\arraybackslash}p{0.85\textwidth}@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \small #3 & \\
+      \textit{\small #4} & \textit{\small #5} \\
+    \end{tabular*}\vspace{2pt}
+}
 
 % Award entry: {title}{date}{description}
 % Bold title with the date on the right, then the description wrapping across the full width.
@@ -223,13 +232,12 @@
 %-----------PUBLICATIONS-----------
 \section{\texorpdfstring{PUBLICATIONS \ {\normalfont\footnotesize\itshape\textsuperscript{*}Equal contribution}}{PUBLICATIONS}}
   \resumeSubHeadingListStart
-    \resumePublicationNoted
+    \resumePublicationPlain
       {MemPMI: Test-Time Auditing of World-Model Memory}
       {Feb 2027}
       {Abrar Zahin Raihan\textsuperscript{*}, \textbf{Aurchi Chowdhury\textsuperscript{*}} and Nazia Tasnim}
       {\href{https://robust-ai-2027.github.io/aaai27_workshop/}{\textcolor{black}{Workshop on Multi-Objective and Multi-Task Optimization for Robust AI (MultiRobust), AAAI 2027}}}
       {Montr\'eal, Canada}
-      {Extended version to be submitted to \href{https://iccv.thecvf.com/}{ICCV 2027}}
     \resumePublication
       {Causal Localization of the English Pivot in LLaVA: Mechanistic VLM Analysis and Training-Free Multilingual Steering}
       {Jul 2026}
@@ -247,8 +255,8 @@
   \resumeSubHeadingListEnd
 \vspace{-5pt}
 
-%-----------UNDER REVIEW-----------
-\section{\texorpdfstring{UNDER REVIEW \ {\normalfont\footnotesize\itshape\textsuperscript{*}Equal contribution}}{UNDER REVIEW}}
+%-----------UNDER REVIEW & PLANNED SUBMISSIONS-----------
+\section{\texorpdfstring{UNDER REVIEW \& PLANNED SUBMISSIONS \ {\normalfont\footnotesize\itshape\textsuperscript{*}Equal contribution}}{UNDER REVIEW AND PLANNED SUBMISSIONS}}
   \resumeSubHeadingListStart
     \resumeUnderReviewLinked
       {Not All in One View: Bringing Evidence Together for Training-Free Chart and Table Question Answering}
@@ -258,6 +266,10 @@
       {Nothing to Attend To: Redundancy, Not Synergy, in Multimodal Molecular Property Prediction}
       {Abrar Zahin Raihan\textsuperscript{*}, \textbf{Aurchi Chowdhury\textsuperscript{*}}, Md Toki Tahmid, Tanjeem Azwad Zaman, \mbox{Era Sanjida Islam} and \mbox{M.\ Saifur Rahman}}
       {\href{https://arxiv.org/abs/2612.12678}{\raisebox{-0.2\height}\faFilePdf\ Paper}}
+    \resumeUnderReviewNoted
+      {MemPMI: Test-Time Auditing of World-Model Memory (Extended Version)}
+      {Abrar Zahin Raihan\textsuperscript{*}, \textbf{Aurchi Chowdhury\textsuperscript{*}} and Nazia Tasnim}
+      {Extended version to be submitted to a future computer vision conference}
   \resumeSubHeadingListEnd
 \vspace{-5pt}
 
