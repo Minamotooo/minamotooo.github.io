@@ -9,7 +9,7 @@
   title: "MemPMI: Test-Time Auditing of World-Model Memory"
   authors: ["Abrar Zahin Raihan*", "Aurchi Chowdhury*", "Nazia Tasnim"]
   venue: '<em>In <a href="https://robust-ai-2027.github.io/aaai27_workshop/" target="_blank">Workshop on Multi-Objective and Multi-Task Optimization for Robust AI (MultiRobust)</a> at AAAI 2027</em>, Feb 2027'
-  note: '<span style="color:#27ae60;font-weight:600;">Accepted</span>'
+  note: '<span style="color:#27ae60;font-weight:600;">Accepted</span> · <u><b>Non-archival</b></u> · <u><b>Poster</b></u>'
   figure: mempmi-memory-audit.jpg
   figure_alt: "MemPMI on Minecraft and Loopcraft: an out-of-date memory frame, the model's prediction with it, the MemPMI map locating the change, and the prediction after forgetting it"
   extension: "Extended version to be submitted to a future computer vision conference"
