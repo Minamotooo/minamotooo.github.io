@@ -44,7 +44,7 @@ cv:
           - Nazia Tasnim
         publisher: "<a href='https://robust-ai-2027.github.io/aaai27_workshop/' target='_blank'>Workshop on Multi-Objective and Multi-Task Optimization for Robust AI (MultiRobust), AAAI 2027</a>"
         releaseDate: 2027-02
-        summary: "Abrar Zahin Raihan<sup>*</sup>, <strong>Aurchi Chowdhury<sup>*</sup></strong> and Nazia Tasnim<br>Montréal, Canada<br><em>Extended version to be submitted to <a href='https://iccv.thecvf.com/' target='_blank'>ICCV 2027</a></em><br><small><em><sup>*</sup>Equal contribution</em></small>"
+        summary: "Abrar Zahin Raihan<sup>*</sup>, <strong>Aurchi Chowdhury<sup>*</sup></strong> and Nazia Tasnim<br>Montréal, Canada<br><small><em><sup>*</sup>Equal contribution</em></small>"
 
       - title: "Causal Localization of the English Pivot in LLaVA: Mechanistic VLM Analysis and Training-Free Multilingual Steering"
         authors:
@@ -64,12 +64,15 @@ cv:
         url: https://github.com/azraihan/affordance_crystallization
         summary: "Abrar Zahin Raihan<sup>*</sup> and <strong>Aurchi Chowdhury<sup>*</sup></strong><br>Denver, CO<br><a href='https://embodied-ai.org/papers/2026/32_Where_Do_Affordances_Crysta.pdf' target='_blank'><i class='fa-solid fa-file-pdf'></i> Paper</a> &#124; <a href='https://github.com/azraihan/affordance_crystallization' target='_blank'><i class='fa-brands fa-github'></i> Code</a><br><small><em><sup>*</sup>Equal contribution</em></small>"
 
-    Under Review:
+    Under Review & Planned Submissions:
       - title: "Not All in One View: Bringing Evidence Together for Training-Free Chart and Table Question Answering"
         summary: "Abrar Zahin Raihan<sup>*</sup>, <strong>Aurchi Chowdhury<sup>*</sup></strong> and Nazia Tasnim<br><a href='https://arxiv.org/abs/2612.15776' target='_blank'><i class='fa-solid fa-file-pdf'></i> Paper</a><br><small><em><sup>*</sup>Equal contribution</em></small>"
 
       - title: "Nothing to Attend To: Redundancy, Not Synergy, in Multimodal Molecular Property Prediction"
         summary: "Abrar Zahin Raihan<sup>*</sup>, <strong>Aurchi Chowdhury<sup>*</sup></strong>, Md Toki Tahmid, Tanjeem Azwad Zaman, Era Sanjida Islam and M. Saifur Rahman<br><a href='https://arxiv.org/abs/2612.12678' target='_blank'><i class='fa-solid fa-file-pdf'></i> Paper</a><br><small><em><sup>*</sup>Equal contribution</em></small>"
+
+      - title: "MemPMI: Test-Time Auditing of World-Model Memory (Extended Version)"
+        summary: "Abrar Zahin Raihan<sup>*</sup>, <strong>Aurchi Chowdhury<sup>*</sup></strong> and Nazia Tasnim<br><em>Extended version to be submitted to a future computer vision conference</em><br><small><em><sup>*</sup>Equal contribution</em></small>"
 
     Research Collaborations:
       - position: "<a href='https://nus.edu.sg/' target='_blank'>National University of Singapore</a> (Ongoing)"
