@@ -1058,6 +1058,23 @@ html {
   color: var(--global-theme-color);
 }
 
+/* Highlighted info box in a paper's button row (bib field `extension`), outlined like the award button. */
+.publications ol.bibliography li .links .extension.btn {
+  margin: 0;
+  padding: 0.2rem 0.75rem;
+  border: 1px solid var(--global-highlight-color);
+  border-radius: 6px;
+  background: var(--global-card-bg-color);
+  color: var(--global-text-color);
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.publications ol.bibliography li .links span.extension.btn {
+  cursor: default;
+}
+
 .publications ol.bibliography li .hidden {
   border-radius: 8px;
 }
