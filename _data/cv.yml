@@ -64,13 +64,14 @@ cv:
         url: https://github.com/azraihan/affordance_crystallization
         summary: "Abrar Zahin Raihan<sup>*</sup> and <strong>Aurchi Chowdhury<sup>*</sup></strong><br>Denver, CO<br><a href='https://embodied-ai.org/papers/2026/32_Where_Do_Affordances_Crysta.pdf' target='_blank'><i class='fa-solid fa-file-pdf'></i> Paper</a> &#124; <a href='https://github.com/azraihan/affordance_crystallization' target='_blank'><i class='fa-brands fa-github'></i> Code</a><br><small><em><sup>*</sup>Equal contribution</em></small>"
 
-    Under Review & Planned Submissions:
+    Under Review:
       - title: "Not All in One View: Bringing Evidence Together for Training-Free Chart and Table Question Answering"
         summary: "Abrar Zahin Raihan<sup>*</sup>, <strong>Aurchi Chowdhury<sup>*</sup></strong> and Nazia Tasnim<br><a href='https://arxiv.org/abs/2612.15776' target='_blank'><i class='fa-solid fa-file-pdf'></i> Paper</a><br><small><em><sup>*</sup>Equal contribution</em></small>"
 
       - title: "Nothing to Attend To: Redundancy, Not Synergy, in Multimodal Molecular Property Prediction"
         summary: "Abrar Zahin Raihan<sup>*</sup>, <strong>Aurchi Chowdhury<sup>*</sup></strong>, Md Toki Tahmid, Tanjeem Azwad Zaman, Era Sanjida Islam and M. Saifur Rahman<br><a href='https://arxiv.org/abs/2612.12678' target='_blank'><i class='fa-solid fa-file-pdf'></i> Paper</a><br><small><em><sup>*</sup>Equal contribution</em></small>"
 
+    Planned Submissions:
       - title: "MemPMI: Test-Time Auditing of World-Model Memory"
         summary: "Abrar Zahin Raihan<sup>*</sup>, <strong>Aurchi Chowdhury<sup>*</sup></strong> and Nazia Tasnim<br><em>Extended version to be submitted to a future computer vision conference</em><br><small><em><sup>*</sup>Equal contribution</em></small>"
 
