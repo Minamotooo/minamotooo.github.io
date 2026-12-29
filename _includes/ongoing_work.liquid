@@ -8,7 +8,10 @@
         <div class="col col-sm-2 abbr">
           <abbr class="badge rounded">{{ work.label | default: 'Ongoing' }}</abbr>
         </div>
-        <div class="col-sm-10">
+        <div class="col-sm-10{% if work.figure %} has-figure{% endif %}">
+          {% if work.figure %}
+            {% include pub_figure.liquid file=work.figure alt=work.figure_alt title=work.title fit=work.figure_fit %}
+          {% endif %}
           {% if work.title %}
             <div class="title">{{ work.title }}</div>
           {% endif %}
@@ -17,14 +20,35 @@
           {% if work.funded_by %}
             <div class="pub-credits"><span class="pub-credits__group"><span class="pub-credits__label">Funded by</span> {{ work.funded_by }}</span></div>
           {% endif %}
-          <p class="thesis-desc">{{ work.description }}</p>
-          {% if work.award %}
+          {% if work.description %}
+            <p class="thesis-desc">{{ work.description }}</p>
+          {% endif %}
+          {% if work.abstract or work.extension or work.award %}
             <div class="links">
-              <a class="award btn btn-sm z-depth-0" role="button">{{ work.award_name | default: 'Awarded' }}</a>
+              {% if work.abstract %}
+                <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+              {% endif %}
+              {% if work.extension %}
+                {% if work.extension_url %}
+                  <a href="{{ work.extension_url }}" class="extension btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">{{ work.extension }}</a>
+                {% else %}
+                  <span class="extension btn btn-sm z-depth-0">{{ work.extension }}</span>
+                {% endif %}
+              {% endif %}
+              {% if work.award %}
+                <a class="award btn btn-sm z-depth-0" role="button">{{ work.award_name | default: 'Awarded' }}</a>
+              {% endif %}
             </div>
-            <div class="award hidden d-print-inline">
-              <p>{{ work.award | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
-            </div>
+            {% if work.abstract %}
+              <div class="abstract hidden">
+                <p>{{ work.abstract }}</p>
+              </div>
+            {% endif %}
+            {% if work.award %}
+              <div class="award hidden d-print-inline">
+                <p>{{ work.award | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+              </div>
+            {% endif %}
           {% endif %}
         </div>
       </div>
